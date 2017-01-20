@@ -12,7 +12,7 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
-* Slack: k8455 - GitHub: laurivirtanen
+* Slack: k8455  GitHub: laurivirtanen
 * Versionumero 0.01
 * [Linkki vaatimusmäärittelyyn]()
 
