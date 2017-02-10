@@ -8,7 +8,8 @@
 * [Sidosryhmäkuva]()
 * [Asiakaspolku]()
 * [Yleinen käyttötapaus]()
-* [Yleiset toiminnalliset vaatimukset](#Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions))
+* [Yleiset toiminnalliset vaatimukset](#vaatimusmaarittely#tuotteen-yleisiä-vaatimuksia-ja-rajoituksia-general-requirements-and-restrictions)
+vaatimusmaarittely#tuotteen-yleisi%C3%A4-vaatimuksia-ja-rajoituksia-general-requirements-and-restrictions
 * [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelu MockUp]()
 * [Tärkeimmät ominaisuudet]()
