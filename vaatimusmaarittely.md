@@ -61,10 +61,10 @@
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ001 | Vaatimus | Opiskelijan pitää pystyä muokkaamaan arvioijien tietoja jälkikäteen | Kuka vastaa | 
+| GENREQ002 | Vaatimus | Sivu pitää lähettää kaikille arvioijille samanaikaisesti | Kuka vastaa | 
+| GENREQ003 | Vaatimus | Työn-antajan arviointityökalu pitää olla yksinkertaisempi kuin muut | Kuka vastaa | 
+| GENREQ004 | Vaatimus? | Opiskelijan ja opettajien arviointia ei voi lähettää, jos joku kenttä on jätetty tyhjäksi | Kuka vastaa | 
 | GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
 
