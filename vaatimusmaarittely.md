@@ -6,7 +6,7 @@
 * [Asiakastarina](#johdatus)
 * [Sidosryhmät ja profiilikuvaukset]()
 * [Sidosryhmäkuva]()
-* [Asiakaspolku]()
+* [Asiakaspolku](#asiakaspolku)
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset](#tuotteen-yleisi%C3%A4-vaatimuksia-ja-rajoituksia-general-requirements-and-restrictions)
 * [Yleiset ei-toiminnalliset vaatimukset]()
