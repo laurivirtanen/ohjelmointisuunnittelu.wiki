@@ -63,10 +63,11 @@
 |:-:|:-:|:-:|:-:|
 | GENREQ001 | Vaatimus | Opiskelijan pitää pystyä muokkaamaan arvioijien tietoja jälkikäteen | Kuka vastaa | 
 | GENREQ002 | Vaatimus | Sivu pitää lähettää kaikille arvioijille samanaikaisesti | Kuka vastaa | 
-| GENREQ003 | Vaatimus | Työn-antajan arviointityökalu pitää olla yksinkertaisempi kuin muut | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Opiskelijan ja opettajien arviointia ei voi lähettää, jos joku kenttä on jätetty tyhjäksi | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
+| GENREQ003 | Vaatimus | Työnantajan arviointityökalu pitää olla yksinkertaisempi kuin muiden | Kuka vastaa | 
+| GENREQ004 | Vaatimus | Opiskelijan ja opettajien arviointia ei voi lähettää, jos joku kenttä on jätetty tyhjäksi | Kuka vastaa | 
+| GENREQ005 | Vaatimus | Arvioijien tiedot on haettava tietokannasta | Opiskelija | 
+| GENREQ006 | Vaatimus | Työn pitää olla luettavissa arviointityökalussa | Kuka vastaa | 
+| GENREQ006 | Vaatimus | Arviointityökalu ei voi ottaa kuin 5 arviointia(Opiskelija, vertaisopiskelija, 1. opettaja vertaisope ja työnantaja) | Kuka vastaa | 
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
