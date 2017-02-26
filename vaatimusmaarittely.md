@@ -17,14 +17,17 @@
 * [Testaus ja laadunvarmistus]()
 * [Lähteet]()
 
-## Johdatus
-Vaatimusmäärittelyn tekeminen ohjelmistosuunnittelu kurssia varten.
-Asiakas tilasi suunniteltavaksi arviointityökalun Ammattikorkeakoululle, joka pohjautuisi olemassa oleviin opinnäytetyö arviointikriteereihin. Siirtäen arviointimenetelmät tietokonejärjestelmään voidaan pakottaa kriteereiden käyttö. 
+## Johdatus 
+
+Vaatimusmäärittelyn tekeminen ohjelmistosuunnittelu kurssia varten. Asiakas tilasi suunniteltavaksi arviointityökalun Ammattikorkeakoululle, joka pohjautuisi olemassa oleviin opinnäytetyö arviointikriteereihin. Siirtäen arviointimenetelmät tietokonejärjestelmään voidaan pakottaa kriteereiden käyttö. 
+
 --
 
 
 ### Palvelukuvaus
+
 Kun Opiskelija lähettää viimeisen version opinnäytetyöstään arvioitavaksi, lähtee neljälle, (1. ohjaaja, 2. ohjaaja, vertaisopiskelija ja tilaaja/työnantaja) muulle ihmisille sähköposti linkki hänen työhönsä. Kun kaikki arvioijat, mukaanlukien opiskelija itse, on arvioinut työn. Lisätään työ arvioitujen töiden listalle, josta opintotoimiston ryhmä hyväksyy/hylkää työn. 
+
 --
 
 ### Vaatimusmäärittelytyön tilaaja
