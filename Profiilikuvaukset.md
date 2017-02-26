@@ -20,7 +20,9 @@ Mahdollinen asiakas
 --
 
 ## Etunimi Sukunimi
-![](https://www.all-about-photo.com/images/PHOT-platon-500-V-6.jpg)
+<img src="http://cliparting.com/wp-content/uploads/2016/09/Student-free-school-clipart-clip-art-pictures-graphics-and-illustrations.jpg" width="256">
+
+
 
   * 58 vuotias. 
   * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
@@ -37,7 +39,7 @@ Mahdollinen asiakas
 
 --
 ## Etunimi Sukunimi
-![](https://www.all-about-photo.com/images/PHOT-platon-500-V-6.jpg)
+<img src="https://img.clipartfox.com/c9915a566fe683c2869e9779dd58fbbd_history20teacher20clipart-clipart-teacher_377-400.jpeg" width="256">
 
   * 58 vuotias. 
   * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
@@ -54,7 +56,7 @@ Mahdollinen asiakas
 #Profiilikuvaukset
 
 ## Etunimi Sukunimi
-![](https://www.all-about-photo.com/images/PHOT-platon-500-V-6.jpg)
+<img src="http://content.mycutegraphics.com/graphics/detective/detective-face-clip-art.png" width="256">
 
   * 58 vuotias. 
   * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
