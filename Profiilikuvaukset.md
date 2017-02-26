@@ -33,49 +33,40 @@ Opiskelija
 ## Etunimi Sukunimi
 <img src="https://img.clipartfox.com/c9915a566fe683c2869e9779dd58fbbd_history20teacher20clipart-clipart-teacher_377-400.jpeg" width="256">
 
-  * 58 vuotias. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
+  * 48 vuotias. 
+  * Vanhanaikainen opettaja huitomassa karttakepillä ja väkisin opettamalla vanhalla hyvällä tavalla
 
-  * Arvo: 
+  * Arvo: Perhe
 
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+Ohjaaja
+
 #Profiilikuvaukset
 
 ## Etunimi Sukunimi
 <img src="http://content.mycutegraphics.com/graphics/detective/detective-face-clip-art.png" width="256">
 
-  * 58 vuotias. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
-
-  * Arvo: 
+  * 24. 
+  * Opiskelija joka keskittyy mieluummin muihin asioihin tietokoneen parissa.
+  * Arvo: ???
 
 
 ### Ryhmä/segmentti:
-Tilaaja
+
+Opiskelija/Vertais opiskelija
 
 Mahdollinen asiakas
 
 --
 
 ## Etunimi Sukunimi
+
 <img src="https://www.wired.com/images_blogs/rawfile/2013/04/Platon_BillClinton-660x918.jpg" width="256">
-  * 58 vuotias. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
 
-  * Arvo: 
-
+  * 54 vuotias. 
+  * Kiireinen työnantaja
 
 ### Ryhmä/segmentti:
 
@@ -87,5 +78,3 @@ Mahdollinen asiakas
 
   * 25 vuotias. 
   * Hakkeri joka yrittää läpäistä jokaisen systeemin
-  * Arvo: Raha, Kaaos
-
