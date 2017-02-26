@@ -73,8 +73,7 @@ Mahdollinen asiakas
 --
 
 ## Etunimi Sukunimi
-![]()
-
+<img src="https://www.wired.com/images_blogs/rawfile/2013/04/Platon_BillClinton-660x918.jpg" width="256">
   * 58 vuotias. 
   * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
 projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
@@ -90,7 +89,7 @@ Mahdollinen asiakas
 
 --
 ## Hacker Dude
-![](http://1.bp.blogspot.com/-hNC-oT6f-fY/TeXxO26yjvI/AAAAAAAAAOY/qfkOqdKkBi8/s1600/platon-photographer-putin-man-of-the-year-portrait.jpg = 150x150)
+<img src="http://1.bp.blogspot.com/-hNC-oT6f-fY/TeXxO26yjvI/AAAAAAAAAOY/qfkOqdKkBi8/s1600/platon-photographer-putin-man-of-the-year-portrait.jpg" width="256">
 
   * 25 vuotias. 
   * Hakkeri joka yrittää läpäistä jokaisen systeemin
