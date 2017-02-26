@@ -51,16 +51,11 @@ Kun Opiskelija lähettää viimeisen version opinnäytetyöstään arvioitavaksi
 
 
 --
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
 ## Asiakaspolku (Customer Journey)
 
 ![](https://i.imgur.com/wTQNc72.png)
 
 --
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
