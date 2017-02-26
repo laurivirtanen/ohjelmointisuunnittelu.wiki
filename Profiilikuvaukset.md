@@ -4,38 +4,30 @@
 ![](https://www.all-about-photo.com/images/PHOT-platon-500-V-6.jpg)
 
   * 58 vuotias. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
+  * Opettaja joka panostaa opiskelijoiden lopputulokseen ja valmistumiseen
 
-  * Arvo: 
+  * Arvo: Ura
 
 
 ### Ryhmä/segmentti:
-Tilaaja
 
-Mahdollinen asiakas
+Ohjaaja
 
 --
 
-## Etunimi Sukunimi
+## Oliver Opiskelija
 <img src="http://cliparting.com/wp-content/uploads/2016/09/Student-free-school-clipart-clip-art-pictures-graphics-and-illustrations.jpg" width="256">
 
 
 
-  * 58 vuotias. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
-
-  * Arvo: 
+  * 23 vuotias opiskelija
+  * Tekee kouluhommat täydellisesti ennen kuin niitä on edes annettu
+  * Arvo: Opiskelu, Ura 
 
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+Opiskelija
 
 --
 ## Etunimi Sukunimi
