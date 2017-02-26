@@ -90,7 +90,7 @@ Mahdollinen asiakas
 
 --
 ## Hacker Dude
-![](http://1.bp.blogspot.com/-hNC-oT6f-fY/TeXxO26yjvI/AAAAAAAAAOY/qfkOqdKkBi8/s1600/platon-photographer-putin-man-of-the-year-portrait.jpg = 250x250)
+![](http://1.bp.blogspot.com/-hNC-oT6f-fY/TeXxO26yjvI/AAAAAAAAAOY/qfkOqdKkBi8/s1600/platon-photographer-putin-man-of-the-year-portrait.jpg = 150x150)
 
   * 25 vuotias. 
   * Hakkeri joka yrittää läpäistä jokaisen systeemin
