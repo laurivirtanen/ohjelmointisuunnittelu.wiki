@@ -47,6 +47,7 @@ Kun Opiskelija lähettää viimeisen version opinnäytetyöstään arvioitavaksi
 
 ![](http://i.imgur.com/lKl34EV.png)
 
+#[Profiilikuvaukset](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/Profiilikuvaukset)
 
 
 --
