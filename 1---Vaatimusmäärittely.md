@@ -56,6 +56,8 @@ Kun Opiskelija lähettää viimeisen version opinnäytetyöstään arvioitavaksi
 
 ## Asiakaspolku (Customer Journey)
 
+![](https://i.imgur.com/wTQNc72.png)
+
 --
 ![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
 
