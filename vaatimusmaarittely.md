@@ -45,12 +45,9 @@ Kun Opiskelija lähettää viimeisen version opinnäytetyöstään arvioitavaksi
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 
-
---
-
-## Sidosryhmäkuva (Stakeholder map)
-
 ![](http://i.imgur.com/lKl34EV.png)
+
+
 
 --
 
