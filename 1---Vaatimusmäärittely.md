@@ -30,14 +30,6 @@ Kun Opiskelija lähettää viimeisen version opinnäytetyöstään arvioitavaksi
 
 --
 
-### Vaatimusmäärittelytyön tilaaja
-
---
-
-### Vaatimusmäärittelyn toimittaja
-
---
-
 ## Asiakastarina
 
 --
