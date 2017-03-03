@@ -145,7 +145,7 @@ Kun Opiskelija lähettää viimeisen version opinnäytetyöstään arvioitavaksi
 
 --
 
-[Prototyyppi/Mockup](https://www.fluidui.com/editor/live/preview/p_7nvpwuOAOeEqhcN18CwH1dDVJeyZLA45.1488545431194)
+[![](http://i.imgur.com/Qn7EyhJ.png)](https://www.fluidui.com/editor/live/preview/p_7nvpwuOAOeEqhcN18CwH1dDVJeyZLA45.1488545431194)
 
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
