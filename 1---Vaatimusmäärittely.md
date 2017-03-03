@@ -80,44 +80,16 @@ Opinnäytetyön viimeinen versio lähetetään arviointityökaluun. Opiskelija v
 | GENREQ009 | Vaatimus | Täytyy olla nähtävissä että on tehty ja palautettu arviointi kyseiseen työhön | Kuka vastaa | 
 | GENREQ010 | Vaatimus | Työnantajan arviointityökalu pitää olla yksinkertaisempi kuin muiden | Kuka vastaa | 
 | GENREQ011 | Vaatimus | Arvosana merkataan opinnäytetöiden tietokantaan josta opintotoimisto hyväksyy/hylkää | Kuka vastaa | 
-| REQ001 | Vaatimus? | Sivu on oltava vähintään suomeksi ja englanniksi | Kuka vastaa | 
-
-
-## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
-
---
-
-### Suorituskyky? (Performance)
-
---
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
+| REQ00x | Vaatimus? | Sivu on oltava vähintään suomeksi ja englanniksi | Kuka vastaa | 
 | REQ00x | Vaatimus? | Lagi pysyy alle X(MUUTA)ms hitaillakin yhteyksillä | Kuka vastaa | 
 | REQ00x | Vaatimus? | Toimii sulavasti vanhemmallakin laitteella | Kuka vastaa | 
-
-### Luotettavuus?
-
---
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
 | REQ00x | Vaatimus? | Piilotettu versionhallinta tiedoista | Kuka vastaa | 
-
---
-### Käytettävyys
-
---
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
 | REQ001 | Vaatimus? | Näyttää ammattimaiselta sivulta| Kuka vastaa | 
 | REQ002 | Vaatimus? | Helppo käyttää | Kuka vastaa | 
 | REQ003 | Vaatimus? | Skaalautuvuus mobiililaitteille | Kuka vastaa | 
 
 
 ## Palvelu MockUp-prototyyppi
-
-
 --
 
 [![](http://i.imgur.com/Qn7EyhJ.png)](https://www.fluidui.com/editor/live/preview/p_7nvpwuOAOeEqhcN18CwH1dDVJeyZLA45.1488545431194)
