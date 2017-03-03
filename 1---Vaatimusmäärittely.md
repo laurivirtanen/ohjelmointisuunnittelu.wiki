@@ -24,12 +24,10 @@ Vaatimusmäärittelyn tekeminen ohjelmistosuunnittelu kurssia varten. Asiakas ti
 
 
 ## Palvelukuvaus
---
 Kun Opiskelija lähettää viimeisen version opinnäytetyöstään arvioitavaksi, lähtee neljälle, (1. ohjaaja, 2. ohjaaja, vertaisopiskelija ja tilaaja/työnantaja) muulle ihmisille sähköposti linkki hänen työhönsä. Kun kaikki arvioijat, mukaanlukien opiskelija itse, on arvioinut työn. Lisätään työ arvioitujen töiden listalle, josta opintotoimiston ryhmä hyväksyy/hylkää työn. 
 
 
 ## Asiakastarina
-
 Opinnäytetyön viimeinen versio lähetetään arviointityökaluun. Opiskelija valitsee neljä sähköpostia joille menee uniikit linkit kyseiseen työhön, opiskelijalla pysyy kokoajan mahdollisuus muokata arvioitavia henkilöitä yhteistyössä jommakumman ohjaajan kanssa, jos hän ei ole palauttanut arvosanaa. Opiskelija ei näe annettuja arvosanoja, eikä pääse tekemään muuta kuin arvioimaan työn. Hän saa tiedon kun kaikki arvioijat ovat arvioineet työn ja keskiarvon sen hetkisestä arvioinnista. Sen jälkeen työ lähetetään lautakunnalle loppuarviointiin jossa työ saattaa vielä muuttaa arvosanaa.
 
 --
