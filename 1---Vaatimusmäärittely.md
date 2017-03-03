@@ -59,10 +59,6 @@ Opinnäytetyön viimeinen versio lähetetään arviointityökaluun. Opiskelija v
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ001 | Vaatimus? | Sivu on oltava vähintään suomeksi ja englanniksi | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
@@ -104,7 +100,6 @@ Opinnäytetyön viimeinen versio lähetetään arviointityökaluun. Opiskelija v
 |:-:|:-:|:-:|:-:|
 | REQ00x | Vaatimus? | Lagi pysyy alle X(MUUTA)ms hitaillakin yhteyksillä | Kuka vastaa | 
 | REQ00x | Vaatimus? | Toimii sulavasti vanhemmallakin laitteella | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
 
 ### Luotettavuus?
 
@@ -112,23 +107,8 @@ Opinnäytetyön viimeinen versio lähetetään arviointityökaluun. Opiskelija v
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ00x | Vaatimus? | Piilotettu versionhallinta tiedoista | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-
-
-### Tietoturva?
 
 --
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-
 ### Käytettävyys
 
 --
@@ -138,8 +118,6 @@ Opinnäytetyön viimeinen versio lähetetään arviointityökaluun. Opiskelija v
 | REQ001 | Vaatimus? | Näyttää ammattimaiselta sivulta| Kuka vastaa | 
 | REQ002 | Vaatimus? | Helppo käyttää | Kuka vastaa | 
 | REQ003 | Vaatimus? | Skaalautuvuus mobiililaitteille | Kuka vastaa | 
-| REQ004 | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ005 | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
 
 ## Palvelu MockUp-prototyyppi
