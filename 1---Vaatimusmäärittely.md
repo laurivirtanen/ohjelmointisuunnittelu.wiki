@@ -80,7 +80,6 @@ Opinnäytetyön viimeinen versio lähetetään arviointityökaluun. Opiskelija v
 | GENREQ009 | Vaatimus | Täytyy olla nähtävissä että on tehty ja palautettu arviointi kyseiseen työhön | Kuka vastaa | 
 | GENREQ010 | Vaatimus | Työnantajan arviointityökalu pitää olla yksinkertaisempi kuin muiden | Kuka vastaa | 
 | GENREQ011 | Vaatimus | Arvosana merkataan opinnäytetöiden tietokantaan josta opintotoimisto hyväksyy/hylkää | Kuka vastaa | 
-
 | REQ001 | Vaatimus? | Sivu on oltava vähintään suomeksi ja englanniksi | Kuka vastaa | 
 
 
