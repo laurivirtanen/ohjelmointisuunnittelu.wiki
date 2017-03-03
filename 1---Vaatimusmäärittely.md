@@ -31,8 +31,7 @@ Kun Opiskelija lähettää viimeisen version opinnäytetyöstään arvioitavaksi
 Opinnäytetyön viimeinen versio lähetetään arviointityökaluun. Opiskelija valitsee neljä sähköpostia joille menee uniikit linkit kyseiseen työhön, opiskelijalla pysyy kokoajan mahdollisuus muokata arvioitavia henkilöitä yhteistyössä jommakumman ohjaajan kanssa, jos hän ei ole palauttanut arvosanaa. Opiskelija ei näe annettuja arvosanoja, eikä pääse tekemään muuta kuin arvioimaan työn. Hän saa tiedon kun kaikki arvioijat ovat arvioineet työn ja keskiarvon sen hetkisestä arvioinnista. Sen jälkeen työ lähetetään lautakunnalle loppuarviointiin jossa työ saattaa vielä muuttaa arvosanaa.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-
-
+--
 ![](http://i.imgur.com/lKl34EV.png)
 
 #[Profiilikuvaukset](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/Profiilikuvaukset)
@@ -105,7 +104,7 @@ Opinnäytetyön viimeinen versio lähetetään arviointityökaluun. Opiskelija v
 
 
 ## Julkaisun suunnitelma
-
+--
 | Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
 |:-:|:-:|:-:|:-:|
 | 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
@@ -121,9 +120,9 @@ Opinnäytetyön viimeinen versio lähetetään arviointityökaluun. Opiskelija v
 
 
 # Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-
+--
 ### Ylläpito (Maintenance)
-
+--
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ00x | Vaatimus? | Yllläpito | Kuka vastaa | 
