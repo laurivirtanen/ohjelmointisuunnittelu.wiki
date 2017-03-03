@@ -114,11 +114,10 @@ Opinnäytetyön viimeinen versio lähetetään arviointityökaluun. Opiskelija v
 | 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 
 
-# Palvelun/ohjelmiston arkkitehtuuri 
+### Palvelun/ohjelmiston arkkitehtuuri 
 
 ### Yleinen sijoittelunäkymä (Deployment diagram )
 --
-???
 
 
 # Arkkitehtuuriin/teknologiaan liityvät vaatimukset
