@@ -18,7 +18,6 @@
 * [Lähteet]()
 
 ## Johdatus 
---
 Vaatimusmäärittelyn tekeminen ohjelmistosuunnittelu kurssia varten. Asiakas tilasi suunniteltavaksi arviointityökalun Ammattikorkeakoululle, joka pohjautuisi olemassa oleviin opinnäytetyö arviointikriteereihin. Siirtäen arviointimenetelmät tietokonejärjestelmään voidaan pakottaa kriteereiden käyttö. 
 
 
