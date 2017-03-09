@@ -63,6 +63,7 @@ Mahdollinen asiakas
 
   * 54 vuotias. 
   * Rento ei niin tarkka ihminen joka mieluummin keskittyy oman elämänsä asioihin työajalla. Asiat voi unohtua jos mökkikausi jää päälle ja jos asiat ei toimi niin kuin pitäisi ei välttämät välitä siitä.
+
 ### Ryhmä/segmentti:
 Tilaaja tai Opettaja
 
