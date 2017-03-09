@@ -1,17 +1,16 @@
 #Profiilikuvaukset
 
-## Etunimi Sukunimi
+## Herra Isoherra
 ![](https://www.all-about-photo.com/images/PHOT-platon-500-V-6.jpg)
 
-  * 58 vuotias. 
-  * Opettaja joka panostaa opiskelijoiden lopputulokseen ja valmistumiseen
+  * Yli 50 vuotias. 
+  * Ollut virassa vuosikymmeniä, asettaa uran etusijalle ja on arvostettu työssään, tästä syystä häneltä liikenee todella vähän aikaa.
 
-  * Arvo: Ura
 
 
 ### Ryhmä/segmentti:
 
-Ohjaaja
+Ohjaaja tai tilaaja.
 
 --
 
@@ -22,7 +21,6 @@ Ohjaaja
 
   * 23 vuotias opiskelija
   * Tekee kouluhommat täydellisesti ennen kuin niitä on edes annettu
-  * Arvo: Opiskelu, Ura 
 
 
 ### Ryhmä/segmentti:
@@ -30,13 +28,12 @@ Ohjaaja
 Opiskelija
 
 --
-## Etunimi Sukunimi
+## Nasse Nalkuttaja
 <img src="https://img.clipartfox.com/c9915a566fe683c2869e9779dd58fbbd_history20teacher20clipart-clipart-teacher_377-400.jpeg" width="256">
 
   * 48 vuotias. 
   * Vanhanaikainen opettaja huitomassa karttakepillä ja väkisin opettamalla vanhalla hyvällä tavalla
 
-  * Arvo: Perhe
 
 
 ### Ryhmä/segmentti:
@@ -45,12 +42,11 @@ Ohjaaja
 
 #Profiilikuvaukset
 
-## Etunimi Sukunimi
+## Pasi Antero
 <img src="http://content.mycutegraphics.com/graphics/detective/detective-face-clip-art.png" width="256">
 
   * 24. 
   * Opiskelija joka keskittyy mieluummin muihin asioihin tietokoneen parissa.
-  * Arvo: ???
 
 
 ### Ryhmä/segmentti:
@@ -66,11 +62,9 @@ Mahdollinen asiakas
 <img src="https://www.wired.com/images_blogs/rawfile/2013/04/Platon_BillClinton-660x918.jpg" width="256">
 
   * 54 vuotias. 
-  * Kiireinen työnantaja
-
+  * Rento ei niin tarkka ihminen joka mieluummin keskittyy oman elämänsä asioihin työajalla. Asiat voi unohtua jos mökkikausi jää päälle ja jos asiat ei toimi niin kuin pitäisi ei välttämät välitä siitä.
 ### Ryhmä/segmentti:
-
-Mahdollinen asiakas
+Tilaaja tai Opettaja
 
 --
 ## Hacker Dude
@@ -78,3 +72,7 @@ Mahdollinen asiakas
 
   * 25 vuotias. 
   * Hakkeri joka yrittää läpäistä jokaisen systeemin
+
+### Ryhmä/segmentti:
+
+Ulkopuolinen haitta
