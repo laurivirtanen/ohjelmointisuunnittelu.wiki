@@ -18,13 +18,21 @@
 * [Lähteet]()
 
 ## Johdatus 
-Vaatimusmäärittelyn tekeminen ohjelmistosuunnittelu kurssia varten. Asiakas tilasi suunniteltavaksi arviointityökalun Ammattikorkeakoululle, joka pohjautuisi olemassa oleviin opinnäytetyö arviointikriteereihin. Siirtäen arviointimenetelmät tietokonejärjestelmään voidaan pakottaa kriteereiden käyttö. 
 
+Vaatimusmäärittelyn tekeminen ohjelmistosuunnittelu kurssia varten. 
+Asiakas tilasi suunniteltavaksi arviointityökalun Ammattikorkeakoululle, joka pohjautuisi olemassa oleviin opinnäytetyö arviointikriteereihin. Siirtäen arviointimenetelmät tietokonejärjestelmään voidaan pakottaa kriteereiden käyttö. 
 
+### Palvelukuvaus
 
+Opinnäytetöiden arviointityökalu. Sovelluksen vaatimusmäärittelyn tekeminen joka mahdollistaisi yhtenäisemmän, nopeamman ja luotettavamman opinnäytetöiden arvioinnin siirtämällä kaiken mahdollisen sähköiseksi.
 
-## Palvelukuvaus
-Kun Opiskelija lähettää viimeisen version opinnäytetyöstään arvioitavaksi, lähtee neljälle, (1. ohjaaja, 2. ohjaaja, vertaisopiskelija ja tilaaja/työnantaja) muulle ihmisille sähköposti linkki hänen työhönsä. Kun kaikki arvioijat, mukaanlukien opiskelija itse, on arvioinut työn. Lisätään työ arvioitujen töiden listalle, josta opintotoimiston ryhmä hyväksyy/hylkää työn. 
+### Tilaaja
+
+Tilaaja on Karo Saharinen 
+
+### Toimittaja
+
+Lauri Virtanen K8455
 
 
 ## Asiakastarina
