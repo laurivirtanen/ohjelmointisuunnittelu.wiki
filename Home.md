@@ -14,7 +14,7 @@ Tämä on harjoitustyön etusivu
 
 * Slack: k8455  GitHub: laurivirtanen
 * Versionumero 0.01
-* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
+* [Linkki vaatimusmäärittelyyn](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/1---Vaatimusm%C3%A4%C3%A4rittely)
 
 
 
