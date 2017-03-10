@@ -36,7 +36,8 @@ Lauri Virtanen K8455
 
 
 ## Asiakastarina
-Opinnäytetyön viimeinen versio lähetetään arviointityökaluun. Opiskelija valitsee neljä sähköpostia joille menee uniikit linkit kyseiseen työhön, opiskelijalla pysyy kokoajan mahdollisuus muokata arvioitavia henkilöitä yhteistyössä jommakumman ohjaajan kanssa, jos hän ei ole palauttanut arvosanaa. Opiskelija ei näe annettuja arvosanoja, eikä pääse tekemään muuta kuin arvioimaan työn. Hän saa tiedon kun kaikki arvioijat ovat arvioineet työn ja keskiarvon sen hetkisestä arvioinnista. Sen jälkeen työ lähetetään lautakunnalle loppuarviointiin jossa työ saattaa vielä muuttaa arvosanaa.
+
+Osmo Ohjaaja hyväksyy opiskelijan opinnäytetyön arviointivaiheeseen. Hän kirjautuu arviointityökalu nettisivulle, lisää opiskelijan nimen ja sähköpostin, opinnäytetyön/linkin työhön, sekä opiskelijan antamien henkilöiden sähköposti osoitteet ja nimet. Kun Osmo on lisännyt edellä mainitut henkilötiedot, arviointityökalu lähettää henkilökohtaisen nettiosoitteen sähköpostiin jokaiselle työn tuleville arvioijille(Opiskelija, vertaisopiskelija, Osmo Ohjaaja itse, vertaisohjaaja sekä tilaaja). Tämän jälkeen Osmo avaa sähköpostistaan linkin arviointiin ja hyväksyy arviointinsa jonka jälkeen hän ei voi palata arvioimaan samaa työtä uudestaan.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 --
