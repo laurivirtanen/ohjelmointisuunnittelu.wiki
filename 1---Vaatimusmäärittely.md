@@ -74,29 +74,28 @@ Kun kaikki 5 arvostelua on annettu arviointityökalu lähettää kyseisen työn 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus | Opiskelijan pitää pystyä muokkaamaan arvioijien tietoja jälkikäteen | Kuka vastaa | 
-| GENREQ002 | Vaatimus | Sivu pitää lähettää kaikille arvioijille samanaikaisesti | Kuka vastaa | 
-| GENREQ003 | Vaatimus | Työnantajan arviointityökalu pitää olla yksinkertaisempi kuin muiden | Kuka vastaa | 
-| GENREQ004 | Vaatimus | Opiskelijan ja opettajien arviointia ei voi lähettää, jos joku kenttä on jätetty tyhjäksi | Kuka vastaa | 
+| GENREQ001 | Vaatimus | Ohjaajan pitää pystyä muokkaamaan arvioijien tietoja jälkikäteen |  | 
+| GENREQ002 | Vaatimus | Sivu pitää lähettää kaikille arvioijille samanaikaisesti | | 
+| GENREQ004 | Vaatimus | Opiskelijan ja opettajien arviointia ei voi lähettää, jos joku kenttä on jätetty tyhjäksi |  | 
 | GENREQ005 | Vaatimus | Opiskelijan on annettava arvioijien tiedot | Opiskelija | 
 | GENREQ006 | Vaatimus | Opiskelijoiden ja opettajien tiedot on löydyttävä koulun tietokannasta | Opiskelija | 
-| GENREQ007 | Vaatimus | Työn pitää olla luettavissa arviointityökalussa | Kuka vastaa | 
-| GENREQ008 | Vaatimus | Arviointityökalu ei voi ottaa kuin 5 arviointia(Opiskelija, vertaisopiskelija, 1. opettaja vertaisope ja työnantaja) | Kuka vastaa | 
-| GENREQ009 | Vaatimus | Täytyy olla nähtävissä että on tehty ja palautettu arviointi kyseiseen työhön | Kuka vastaa | 
+| GENREQ007 | Vaatimus | Työn pitää olla luettavissa arviointityökalussa |  | 
+| GENREQ008 | Vaatimus | Arviointityökalu ei voi ottaa kuin 5 arviointia(Opiskelija, vertaisopiskelija, 1. opettaja vertaisope ja työnantaja) |  | 
+| GENREQ009 | Vaatimus | Täytyy olla nähtävissä että on tehty ja palautettu arviointi kyseiseen työhön |  | 
 | GENREQ010 | Vaatimus | Työnantajan arviointityökalu pitää olla yksinkertaisempi kuin muiden | Kuka vastaa | 
-| GENREQ011 | Vaatimus | Arvosana merkataan opinnäytetöiden tietokantaan josta opintotoimisto hyväksyy/hylkää | Kuka vastaa | 
+| GENREQ011 | Vaatimus | Arvosana merkataan opinnäytetöiden tietokantaan josta opintotoimisto arvostelee lopullisesti | Kuka vastaa | 
 | REQ00x | Vaatimus? | Sivu on oltava vähintään suomeksi ja englanniksi | Kuka vastaa | 
-| REQ00x | Vaatimus? | Lagi pysyy alle X(MUUTA)ms hitaillakin yhteyksillä | Kuka vastaa | 
 | REQ00x | Vaatimus? | Toimii sulavasti vanhemmallakin laitteella | Kuka vastaa | 
+| REQ00x | Vaatimus? | Toimii sulavasti hitailla nettiyhteyksillä | Kuka vastaa | 
 | REQ00x | Vaatimus? | Piilotettu versionhallinta tiedoista | Kuka vastaa | 
-| REQ001 | Vaatimus? | Näyttää ammattimaiselta sivulta| Kuka vastaa | 
+| REQ001 | Vaatimus? | Näyttää ammattimaiselta sivulta | Kuka vastaa | 
 | REQ002 | Vaatimus? | Helppo käyttää | Kuka vastaa | 
 | REQ003 | Vaatimus? | Skaalautuvuus mobiililaitteille | Kuka vastaa | 
 
 
 ## Palvelu MockUp-prototyyppi
 --
-
+MockUppi opiskelijoille.
 [![](http://i.imgur.com/Qn7EyhJ.png)](https://www.fluidui.com/editor/live/preview/p_7nvpwuOAOeEqhcN18CwH1dDVJeyZLA45.1488545431194)
 
 
@@ -106,8 +105,8 @@ Kun kaikki 5 arvostelua on annettu arviointityökalu lähettää kyseisen työn 
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| [Ominaisuus 1] | | |
+| [Ominaisuus 2] | | |
 | [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 | [Ominaisuus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
