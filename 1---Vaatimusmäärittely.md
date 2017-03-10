@@ -41,7 +41,7 @@ Osmo Ohjaaja hyväksyy opiskelijan opinnäytetyön arviointivaiheeseen. Hän kir
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 --
-![](http://i.imgur.com/lKl34EV.png)
+![](http://i.imgur.com/5iWPxoB.png)
 
 #[Profiilikuvaukset](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/Profiilikuvaukset)
 
