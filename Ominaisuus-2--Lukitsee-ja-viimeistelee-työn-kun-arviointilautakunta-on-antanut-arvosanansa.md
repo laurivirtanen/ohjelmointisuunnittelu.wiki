@@ -1,1 +1,0 @@
- Lukitsee ja viimeistelee työn kun arviointilautakunta on antanut arvosanansa
