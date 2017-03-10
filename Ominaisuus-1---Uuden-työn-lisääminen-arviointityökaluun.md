@@ -1,0 +1,1 @@
+Ohjaaja lisää työn, jonka jälkeen automaattisesti työ menee tietokantaan jonka jälkeen työlle annetuille arvioijien sähköposteille lähetetään sähköpostit että työ on arvioitavissa
