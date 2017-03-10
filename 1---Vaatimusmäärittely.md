@@ -49,7 +49,11 @@ Osmo Ohjaaja hyväksyy opiskelijan opinnäytetyön arviointivaiheeseen. Hän kir
 --
 ## Asiakaspolku (Customer Journey)
 
-![](https://i.imgur.com/wTQNc72.png)
+Nasse Nalkuttaja on hyväksynyt opiskelijan opinnäytetyön arviointivaiheeseen ja ohjaaja Nasse lisää työn arviointityökaluun. Työ lisätään arviointityökalun tietokantaan, jonka jälkeen arviointityökalu lähettä kaikille työhön liitetyille arvioijille sähköpostin(myös ohjaaja Nasselle). Tämän jälkeen Nasse avaa sähköpostista linkin kyseisen työn arviointiin, antaa arvostelunsa ja palauttaa sen joka poistaa kyseisen linkin poissaolon. 
+
+Kun kaikki 5 arvostelua on annettu arviointityökalu lähettää kyseisen työn arvostelulautakunnalle joka antaa viimeisen arvostelun työlle jonka jälkeen työ arvioineen lisätään työkalun tietokantaan
+
+![](http://i.imgur.com/470biuh.png)
 
 --
 
