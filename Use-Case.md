@@ -36,7 +36,4 @@ Tietokantaan lisätään henkilön antama arvosana opinnäytetyölle.
 
 Jokaista opinnäytetyötä kohden arviointi tehdään 5 kertaa, sekä mahdollinen arviointilautakunnan arviointi
 
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
-
-
 
