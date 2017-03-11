@@ -85,10 +85,12 @@ Kun kaikki 5 arvostelua on annettu arviointityökalu lähettää kyseisen työn 
 | ET01 | Sivu on oltava vähintään suomeksi ja englanniksi | 
 | ET02 |  Toimii sulavasti vanhemmallakin laitteella |
 | ET03 |  Toimii sulavasti hitailla nettiyhteyksillä |
-| ET04 |  Piilotettu versionhallinta tiedoista | 
-| ET05 |  Näyttää ammattimaiselta sivulta |
-| ET06 |  Yksinkertainen käyttöliittymä | 
-| ET07 |  Skaalautuvuus mobiililaitteille |
+| ET04 |  Näyttää ammattimaiselta sivulta |
+| ET05 |  Yksinkertainen käyttöliittymä | 
+| ET06 |  Skaalautuvuus mobiililaitteille |
+| ET07 |  Piilotettu versionhallinta tiedoista | 
+| ET08 |  Tekee jokaiselle arvioijalle uniikit osoitteet heidän arvostelusivulle |
+| ET09 | Tallentaa keskeneräisen arvostelun 5 sekunnin välein | 
 
 
 ## Palvelu MockUp-prototyyppi
@@ -102,8 +104,8 @@ Kun kaikki 5 arvostelua on annettu arviointityökalu lähettää kyseisen työn 
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Ominaisuus 1] | | |
-| [Ominaisuus 2] | | |
+| [Ominaisuus 1](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/Ominaisuus-1) | | |
+| [Ominaisuus 2](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/Ominaisuus-2) | | |
 
 
 
