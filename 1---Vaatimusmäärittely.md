@@ -4,7 +4,7 @@
 ## Sisällysluettelo
 
 * [Asiakastarina](#johdatus)
-* [Sidosryhmät ja profiilikuvaukset]()
+* [Sidosryhmät ja profiilikuvaukset](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/1---Vaatimusm%C3%A4%C3%A4rittely#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
 * [Sidosryhmäkuva]()
 * [Asiakaspolku](#asiakaspolku-customer-journey)
 * [Yleinen käyttötapaus]()
