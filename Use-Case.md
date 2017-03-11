@@ -34,15 +34,9 @@ Tietokantaan lisätään henkilön antama arvosana opinnäytetyölle.
 
 ### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
 
-Esim. Muutoksia tehdään n.100/päivässä
+Jokaista opinnäytetyötä kohden arviointi tehdään 5 kertaa, sekä mahdollinen arviointilautakunnan arviointi
 
 ### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
 
 
-
-# Lähde
-
-Tämä wiki-dokumentin runko pohjautuu [Julkisenhallinnon suosituksiin](http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173)
-
-Kiitokset alkuperäisen tekijöille!
 
