@@ -13,13 +13,6 @@ Ohjaaja liittää opinnäytetyöhön tekijän, vertaisopiskelijan, tilaajan, ohj
 
 * [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
 
-
-
-### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
-
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
-
-
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Sivu tarkistaa onko sähköpostiosoitteet oikeassa muodossa
