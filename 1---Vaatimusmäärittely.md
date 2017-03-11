@@ -59,7 +59,6 @@ Kun kaikki 5 arvostelua on annettu arviointityökalu lähettää kyseisen työn 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
-
 --
 
 ## Yleiset käyttötapaukset (General Use Cases)
@@ -70,27 +69,26 @@ Kun kaikki 5 arvostelua on annettu arviointityökalu lähettää kyseisen työn 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
---
-
 | Id | Vaatimuksen kuvaus | 
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Ohjaajan pitää pystyä muokkaamaan arvioijien tietoja jälkikäteen |  | 
-| GENREQ002 | Sivu pitää lähettää kaikille arvioijille samanaikaisesti | | 
-| GENREQ004 |Opiskelijan ja opettajien arviointia ei voi lähettää, jos joku kenttä on jätetty tyhjäksi |  | 
-| GENREQ005 |  Opiskelijan on annettava arvioijien tiedot | Opiskelija | 
-| GENREQ006 |  Opiskelijoiden ja opettajien tiedot on löydyttävä koulun tietokannasta | Opiskelija | 
-| GENREQ007 |  Työn pitää olla luettavissa arviointityökalussa |  | 
-| GENREQ008 |  Arviointityökalu ei voi ottaa kuin 5 arviointia(Opiskelija, vertaisopiskelija, 1. opettaja vertaisope ja työnantaja) |  | 
-| GENREQ009 | Täytyy olla nähtävissä että on tehty ja palautettu arviointi kyseiseen työhön |  | 
+| GENREQ001 | Ohjaajan pitää pystyä muokkaamaan arvioijien tietoja jälkikäteen |  
+| GENREQ002 | Sivu pitää lähettää kaikille arvioijille samanaikaisesti |  
+| GENREQ004 |Opiskelijan ja opettajien arviointia ei voi lähettää, jos joku kenttä on jätetty tyhjäksi |  
+| GENREQ005 |  Opiskelijan on annettava arvioijien tiedot | 
+| GENREQ006 |  Opiskelijoiden ja opettajien tiedot on löydyttävä koulun tietokannasta | 
+| GENREQ007 |  Työn pitää olla luettavissa arviointityökalussa |  
+| GENREQ008 |  Arviointityökalu ei voi ottaa kuin 5 arviointia(Opiskelija, vertaisopiskelija, 1. opettaja vertaisope ja työnantaja) | 
+| GENREQ009 | Täytyy olla nähtävissä että on tehty ja palautettu arviointi kyseiseen työhön |
 | GENREQ010 | Työnantajan arviointityökalu pitää olla yksinkertaisempi kuin muiden | Kuka vastaa | 
-| GENREQ011 |  Arvosana merkataan opinnäytetöiden tietokantaan josta opintotoimisto arvostelee lopullisesti | Kuka vastaa | 
-| REQ00x | Sivu on oltava vähintään suomeksi ja englanniksi | Kuka vastaa | 
-| REQ00x |  Toimii sulavasti vanhemmallakin laitteella | Kuka vastaa | 
-| REQ00x |  Toimii sulavasti hitailla nettiyhteyksillä | Kuka vastaa | 
-| REQ00x |  Piilotettu versionhallinta tiedoista | Kuka vastaa | 
-| REQ001 |  Näyttää ammattimaiselta sivulta | Kuka vastaa | 
-| REQ002 |  Helppo käyttää | Kuka vastaa | 
-| REQ003 |  Skaalautuvuus mobiililaitteille | Kuka vastaa | 
+| GENREQ011 |  Arvosana merkataan opinnäytetöiden tietokantaan josta opintotoimisto arvostelee lopullisesti | 
+| Id |  Ei toiminnaliset |
+| REQ00x | Sivu on oltava vähintään suomeksi ja englanniksi | 
+| REQ00x |  Toimii sulavasti vanhemmallakin laitteella |
+| REQ00x |  Toimii sulavasti hitailla nettiyhteyksillä |
+| REQ00x |  Piilotettu versionhallinta tiedoista | 
+| REQ001 |  Näyttää ammattimaiselta sivulta |
+| REQ002 |  Helppo käyttää | 
+| REQ003 |  Skaalautuvuus mobiililaitteille |
 
 
 ## Palvelu MockUp-prototyyppi
