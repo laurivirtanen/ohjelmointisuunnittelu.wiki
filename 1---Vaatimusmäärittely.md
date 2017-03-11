@@ -67,13 +67,13 @@ Kun kaikki 5 arvostelua on annettu arviointityökalu lähettää kyseisen työn 
 
 
 
-## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
+## Palveluun liittyvät  vaatimukset (Functional Requirements/Non-Functional Requirements).
 
-| Id | Vaatimuksen kuvaus | 
+| **Id **| **Toiminnalliset vaatimukset** | 
 |:-:|:-:|:-:|:-:|
 | GENREQ001 | Ohjaajan pitää pystyä muokkaamaan arvioijien tietoja jälkikäteen |  
 | GENREQ002 | Sivu pitää lähettää kaikille arvioijille samanaikaisesti |  
-| GENREQ004 |Opiskelijan ja opettajien arviointia ei voi lähettää, jos joku kenttä on jätetty tyhjäksi |  
+| GENREQ004 | Opiskelijan ja opettajien arviointia ei voi lähettää, jos joku kenttä on jätetty tyhjäksi |  
 | GENREQ005 |  Opiskelijan on annettava arvioijien tiedot | 
 | GENREQ006 |  Opiskelijoiden ja opettajien tiedot on löydyttävä koulun tietokannasta | 
 | GENREQ007 |  Työn pitää olla luettavissa arviointityökalussa |  
@@ -81,7 +81,7 @@ Kun kaikki 5 arvostelua on annettu arviointityökalu lähettää kyseisen työn 
 | GENREQ009 | Täytyy olla nähtävissä että on tehty ja palautettu arviointi kyseiseen työhön |
 | GENREQ010 | Työnantajan arviointityökalu pitää olla yksinkertaisempi kuin muiden | Kuka vastaa | 
 | GENREQ011 |  Arvosana merkataan opinnäytetöiden tietokantaan josta opintotoimisto arvostelee lopullisesti | 
-| Id |  Ei toiminnaliset |
+| **Id** |  **Ei toiminnaliset** |
 | REQ00x | Sivu on oltava vähintään suomeksi ja englanniksi | 
 | REQ00x |  Toimii sulavasti vanhemmallakin laitteella |
 | REQ00x |  Toimii sulavasti hitailla nettiyhteyksillä |
