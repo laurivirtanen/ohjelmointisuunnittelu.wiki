@@ -72,25 +72,25 @@ Kun kaikki 5 arvostelua on annettu arviointityökalu lähettää kyseisen työn 
 
 --
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus | 
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus | Ohjaajan pitää pystyä muokkaamaan arvioijien tietoja jälkikäteen |  | 
-| GENREQ002 | Vaatimus | Sivu pitää lähettää kaikille arvioijille samanaikaisesti | | 
-| GENREQ004 | Vaatimus | Opiskelijan ja opettajien arviointia ei voi lähettää, jos joku kenttä on jätetty tyhjäksi |  | 
-| GENREQ005 | Vaatimus | Opiskelijan on annettava arvioijien tiedot | Opiskelija | 
-| GENREQ006 | Vaatimus | Opiskelijoiden ja opettajien tiedot on löydyttävä koulun tietokannasta | Opiskelija | 
-| GENREQ007 | Vaatimus | Työn pitää olla luettavissa arviointityökalussa |  | 
-| GENREQ008 | Vaatimus | Arviointityökalu ei voi ottaa kuin 5 arviointia(Opiskelija, vertaisopiskelija, 1. opettaja vertaisope ja työnantaja) |  | 
-| GENREQ009 | Vaatimus | Täytyy olla nähtävissä että on tehty ja palautettu arviointi kyseiseen työhön |  | 
-| GENREQ010 | Vaatimus | Työnantajan arviointityökalu pitää olla yksinkertaisempi kuin muiden | Kuka vastaa | 
-| GENREQ011 | Vaatimus | Arvosana merkataan opinnäytetöiden tietokantaan josta opintotoimisto arvostelee lopullisesti | Kuka vastaa | 
-| REQ00x | Vaatimus? | Sivu on oltava vähintään suomeksi ja englanniksi | Kuka vastaa | 
-| REQ00x | Vaatimus? | Toimii sulavasti vanhemmallakin laitteella | Kuka vastaa | 
-| REQ00x | Vaatimus? | Toimii sulavasti hitailla nettiyhteyksillä | Kuka vastaa | 
-| REQ00x | Vaatimus? | Piilotettu versionhallinta tiedoista | Kuka vastaa | 
-| REQ001 | Vaatimus? | Näyttää ammattimaiselta sivulta | Kuka vastaa | 
-| REQ002 | Vaatimus? | Helppo käyttää | Kuka vastaa | 
-| REQ003 | Vaatimus? | Skaalautuvuus mobiililaitteille | Kuka vastaa | 
+| GENREQ001 | Ohjaajan pitää pystyä muokkaamaan arvioijien tietoja jälkikäteen |  | 
+| GENREQ002 | Sivu pitää lähettää kaikille arvioijille samanaikaisesti | | 
+| GENREQ004 |Opiskelijan ja opettajien arviointia ei voi lähettää, jos joku kenttä on jätetty tyhjäksi |  | 
+| GENREQ005 |  Opiskelijan on annettava arvioijien tiedot | Opiskelija | 
+| GENREQ006 |  Opiskelijoiden ja opettajien tiedot on löydyttävä koulun tietokannasta | Opiskelija | 
+| GENREQ007 |  Työn pitää olla luettavissa arviointityökalussa |  | 
+| GENREQ008 |  Arviointityökalu ei voi ottaa kuin 5 arviointia(Opiskelija, vertaisopiskelija, 1. opettaja vertaisope ja työnantaja) |  | 
+| GENREQ009 | Täytyy olla nähtävissä että on tehty ja palautettu arviointi kyseiseen työhön |  | 
+| GENREQ010 | Työnantajan arviointityökalu pitää olla yksinkertaisempi kuin muiden | Kuka vastaa | 
+| GENREQ011 |  Arvosana merkataan opinnäytetöiden tietokantaan josta opintotoimisto arvostelee lopullisesti | Kuka vastaa | 
+| REQ00x | Sivu on oltava vähintään suomeksi ja englanniksi | Kuka vastaa | 
+| REQ00x |  Toimii sulavasti vanhemmallakin laitteella | Kuka vastaa | 
+| REQ00x |  Toimii sulavasti hitailla nettiyhteyksillä | Kuka vastaa | 
+| REQ00x |  Piilotettu versionhallinta tiedoista | Kuka vastaa | 
+| REQ001 |  Näyttää ammattimaiselta sivulta | Kuka vastaa | 
+| REQ002 |  Helppo käyttää | Kuka vastaa | 
+| REQ003 |  Skaalautuvuus mobiililaitteille | Kuka vastaa | 
 
 
 ## Palvelu MockUp-prototyyppi
