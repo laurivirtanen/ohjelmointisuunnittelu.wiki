@@ -54,9 +54,6 @@ Kun kaikki 5 arvostelua on annettu arviointityökalu lähettää kyseisen työn 
 
 --
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
---
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
