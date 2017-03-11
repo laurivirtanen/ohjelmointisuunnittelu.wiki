@@ -7,14 +7,17 @@ Käyttäjä menee sähköpostistaan arviointityökalun lähettämään linkkiin,
 ![](http://i.imgur.com/T1cLuin.png)
 
 
-###Laatija	Vertaisopiskelija.
+###Laatija - Vertaisopiskelija.
 
   * Arvioidaan toisen opiskelijan tekemä opinnäytetyö
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit	
 
   * rooli 1	Vertaisopiskelija 	Lukuoikeudet
   * rooli 2	Vertaisohjaaja	Lukuoikeudet
+  * rooli 3	Opiskelija 	Lukuoikeudet
+  * rooli 4	Ohjaaja	Kirjoitus- ja lukuoikeudet
+  * rooli 5	Tilaaja	Lukuoikeudet
 
 ### Esitiedot/ehdot	
 
