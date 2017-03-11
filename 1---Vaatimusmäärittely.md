@@ -53,7 +53,8 @@ Nasse Nalkuttaja on hyväksynyt opiskelijan opinnäytetyön arviointivaiheeseen 
 
 Kun kaikki 5 arvostelua on annettu arviointityökalu lähettää kyseisen työn arvostelulautakunnalle joka antaa viimeisen arvostelun työlle jonka jälkeen työ arvioineen lisätään työkalun tietokantaan
 
-![](http://i.imgur.com/470biuh.png)
+[![](http://i.imgur.com/470biuh.png)](http://i.imgur.com/470biuh.png)
+
 
 --
 
