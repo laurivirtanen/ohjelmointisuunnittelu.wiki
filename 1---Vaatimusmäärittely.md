@@ -8,7 +8,6 @@
 * [Asiakaspolku](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/1---Vaatimusm%C3%A4%C3%A4rittely#asiakaspolku-customer-journey)
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset](#tuotteen-yleisi%C3%A4-vaatimuksia-ja-rajoituksia-general-requirements-and-restrictions)
-* [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelu MockUp]()
 * [Tärkeimmät ominaisuudet]()
 * [Testaus ja laadunvarmistus]()
