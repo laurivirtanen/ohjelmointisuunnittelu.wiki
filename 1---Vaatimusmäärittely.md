@@ -71,29 +71,28 @@ Kun kaikki 5 arvostelua on annettu arviointityökalu lähettää kyseisen työn 
 
 | **Id **| **Toiminnalliset vaatimukset** | 
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Ohjaajan pitää pystyä muokkaamaan arvioijien tietoja jälkikäteen |  
-| GENREQ002 | Sivu pitää lähettää kaikille arvioijille samanaikaisesti |  
-| GENREQ004 | Opiskelijan ja opettajien arviointia ei voi lähettää, jos joku kenttä on jätetty tyhjäksi |  
-| GENREQ005 |  Opiskelijan on annettava arvioijien tiedot | 
-| GENREQ006 |  Opiskelijoiden ja opettajien tiedot on löydyttävä koulun tietokannasta | 
-| GENREQ007 |  Työn pitää olla luettavissa arviointityökalussa |  
-| GENREQ008 |  Arviointityökalu ei voi ottaa kuin 5 arviointia(Opiskelija, vertaisopiskelija, 1. opettaja vertaisope ja työnantaja) | 
-| GENREQ009 | Täytyy olla nähtävissä että on tehty ja palautettu arviointi kyseiseen työhön |
-| GENREQ010 | Työnantajan arviointityökalu pitää olla yksinkertaisempi kuin muiden | Kuka vastaa | 
-| GENREQ011 |  Arvosana merkataan opinnäytetöiden tietokantaan josta opintotoimisto arvostelee lopullisesti | 
+| TV01 | Ohjaajien pitää pystyä muokkaamaan arvioijien tietoja jälkikäteen |  
+| TV02 | Arviointisivu pitää lähettää kaikille arvioijille samanaikaisesti |  
+| TV03 | Opiskelijan ja opettajien arviointia ei voi lähettää, jos joku kenttä on jätetty tyhjäksi |  
+| TV04 | Ohjaaja on annettava kaikkien arvioijien tiedot kun työ lisätään | 
+| TV05 |  Opiskelijoiden ja opettajien tiedot on löydyttävä koulun tietokannasta | 
+| TV06 |  Työn pitää olla luettavissa arviointityökalussa |  
+| TV07 |  Arviointityökalu ei voi ottaa kuin 5 arviointia(Opiskelija, vertaisopiskelija, 1. opettaja vertaisope ja työnantaja) | 
+| TV08 | Täytyy olla nähtävissä monta arviointia on tehty |
+| TV09 | Työnantajan arviointityökalu pitää olla yksinkertaisempi kuin muiden | 
+| TV10 |  Arvosana merkataan opinnäytetöiden tietokantaan, josta opintotoimisto arvostelee lopullisesti | 
 | **Id** |  **Ei toiminnaliset** |
-| REQ00x | Sivu on oltava vähintään suomeksi ja englanniksi | 
-| REQ00x |  Toimii sulavasti vanhemmallakin laitteella |
-| REQ00x |  Toimii sulavasti hitailla nettiyhteyksillä |
-| REQ00x |  Piilotettu versionhallinta tiedoista | 
-| REQ001 |  Näyttää ammattimaiselta sivulta |
-| REQ002 |  Helppo käyttää | 
-| REQ003 |  Skaalautuvuus mobiililaitteille |
+| ET01 | Sivu on oltava vähintään suomeksi ja englanniksi | 
+| ET02 |  Toimii sulavasti vanhemmallakin laitteella |
+| ET03 |  Toimii sulavasti hitailla nettiyhteyksillä |
+| ET04 |  Piilotettu versionhallinta tiedoista | 
+| ET05 |  Näyttää ammattimaiselta sivulta |
+| ET06 |  Yksinkertainen käyttöliittymä | 
+| ET07 |  Skaalautuvuus mobiililaitteille |
 
 
 ## Palvelu MockUp-prototyyppi
 --
-MockUppi opiskelijoille.
 [![](http://i.imgur.com/Qn7EyhJ.png)](https://www.fluidui.com/editor/live/preview/p_7nvpwuOAOeEqhcN18CwH1dDVJeyZLA45.1488545431194)
 
 
@@ -105,11 +104,6 @@ MockUppi opiskelijoille.
 | :-: | :-: | :-: |
 | [Ominaisuus 1] | | |
 | [Ominaisuus 2] | | |
-| [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 5](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 6](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| [Ominaisuus 7](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 
 
 
