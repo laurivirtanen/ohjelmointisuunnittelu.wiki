@@ -11,8 +11,6 @@ Ohjaajan lisää uuden opinnäytetyön arviointityökaluun, kun hän on hyväksy
 
 Ohjaaja liittää opinnäytetyöhön tekijän, vertaisopiskelijan, tilaajan, ohjaajan ja vertaisohjaajan nimet ja sähköpostiosoitteet.
 
-* [Use Case 1](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
-
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
 * Sivu tarkistaa onko sähköpostiosoitteet oikeassa muodossa
