@@ -1,6 +1,6 @@
-## KÄYTTÖTAPAUKSEN NIMI esim. Arvioinnin tekeminen
+## Opinnäytetyön arviointi
 
-Käyttäjä menee sähköpostistaan arviointityökalun lähettämään linkkiin, antaa arviointinsa kyseiselle työlle.
+Käyttäjä menee sähköpostistaan arviointityökalun lähettämään linkkiin ja antaa arviointinsa kyseiselle työlle.
 
 ## Kuva
 
