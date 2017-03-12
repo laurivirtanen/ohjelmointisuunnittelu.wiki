@@ -99,10 +99,10 @@ Arvioija huomaa sähköpostistaan, että on saanut opinnäytetyön arvioitavaksi
 
 --
 
-| Ominaisuus | Prioriteetti | Muuta |
+| ID | Ominaisuus |
 | :-: | :-: | :-: |
-| [Ominaisuus 1](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/Ominaisuus-1) | | |
-| [Ominaisuus 2](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/Ominaisuus-2) | | |
+| [Ominaisuus 1](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/Ominaisuus-1) | Uuden opinnäytetyön lisääminen | 
+| [Ominaisuus 2](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/Ominaisuus-2) | | 
 
 
 
