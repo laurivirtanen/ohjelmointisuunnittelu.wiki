@@ -61,6 +61,8 @@ Kun kaikki 5 arvostelua on annettu arviointityökalu lähettää kyseisen työn 
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
+![](http://i.imgur.com/1iWFxKV.png)
+
 Arvioija huomaa sähköpostistaan, että on saanut opinnäytetyön arvioitavaksi. Hän menee sähköpostista tulleeseen linkkiin JAMKin arviointityökaluun ja arvioi joko ennalta luetun opinnäytetyön tai lukee opinnäytetyön arviointityökalun sisällä olleesta linkistä jonka jälkeen hän arvioi opinnäytetyön. 
 [Use-Case 1](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/Use-Case)
 
