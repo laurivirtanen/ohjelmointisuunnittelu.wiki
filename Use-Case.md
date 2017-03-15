@@ -7,7 +7,7 @@ Käyttäjä menee sähköpostistaan arviointityökalun lähettämään linkkiin 
 ![](http://i.imgur.com/T1cLuin.png)
 
 
-###Laatija - Vertaisopiskelija.
+### Laatija - Vertaisopiskelija.
 
   * Arvioidaan toisen opiskelijan tekemä opinnäytetyö
 	
