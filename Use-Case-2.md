@@ -4,7 +4,7 @@ Ohjaaja hyväksyy oppilaan tekemän opinnäytetyön ja viiden arvioijan yhteysti
 
 ## Kuva
 
-![](http://i.imgur.com/T1cLuin.png)
+![](http://i.imgur.com/zuWUk5W.png)
 
 
 ### Laatija - Ohjaaja.
