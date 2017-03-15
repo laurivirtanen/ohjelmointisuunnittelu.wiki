@@ -7,7 +7,7 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-[![](https://photo-viewbug.s3.amazonaws.com/media/mediafiles/2015/08/10/57487291_large1300.jpg)](https://www.viewbug.com/member/masabus)
+[](https://photo-viewbug.s3.amazonaws.com/media/mediafiles/2015/08/10/57487291_large1300.jpg)
 
 
 ### Tiedot
