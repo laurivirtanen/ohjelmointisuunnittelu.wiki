@@ -24,7 +24,11 @@ Opinnäytetöiden arviointityökalu. Sovelluksen vaatimusmäärittelyn tekeminen
 
 ### Tilaaja
 
-Tilaaja on Karo Saharinen 
+Saharinen Karo
+Lehtori, Senior Lecturer
+IT, Institute of Information Technology
+Teknologia, School of Technology
+etunimi.sukunimi@jamk.fi
 
 ### Toimittaja
 
