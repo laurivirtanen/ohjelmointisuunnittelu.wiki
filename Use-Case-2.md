@@ -1,35 +1,41 @@
-## Opinnäytetyön arviointi
+## Opinnäytetyön lisääminen
 
-Käyttäjä menee sähköpostistaan arviointityökalun lähettämään linkkiin ja antaa arviointinsa kyseiselle työlle.
+Ohjaaja hyväksyy oppilaan tekemän opinnäytetyön ja viiden arvioijan yhteystiedot. Hän kirjautuu JAMKin arviointityökaluun joka lähettää kaikille viidelle arvioijalle henkilökohtaiset linkit arviointiin.
 
 ## Kuva
 
 ![](http://i.imgur.com/T1cLuin.png)
 
 
-### Laatija - Vertaisopiskelija.
+### Laatija - Ohjaaja.
 
-  * Arvioidaan toisen opiskelijan tekemä opinnäytetyö
+  * Ohjaaja lisää uuden opinnäytetyön arviointityökaluun
+
 	
 ### Käyttäjäroolit	
 
-  * rooli 1	Vertaisopiskelija 	Lukuoikeudet
-  * rooli 2	Vertaisohjaaja	Lukuoikeudet
-  * rooli 3	Opiskelija 	Lukuoikeudet
-  * rooli 4	Ohjaaja	Kirjoitus- ja lukuoikeudet
-  * rooli 5	Tilaaja	Lukuoikeudet
+  * Ohjaajalla on luku- ja kirjoitusoikeudet
 
 ### Esitiedot/ehdot	
 
-  * Opinnäytetyö on tehty valmiiksi ja työn ohjaaja on lisännyt sen arviointityökaluun. Tämän jälkeen arviointityökalu on lähettänyt henkilökohtaisen linkin jokaiselle arvioijalle. Vertaisopiskelija on päässyt arvioimaan työtä omasta sähköpostistaan.
+  * Opiskelija on tehnyt opinnäytetyön valmiiksi ja ohjaaja on hyväksynyt sen. Ohjaaja on kirjautunut järjestelmään omilla tunnuksillaan.  Opiskelijan ja ohjaajan yhteystiedot ovat JAMKin tietokannassa. Opiskelijalla on opinto oikeutta jäljellä. Viiden arvioijan yhteystiedot ovat oikeassa muodossa. 
 
 ### Käyttötapauksen kuvaus
 
-  * 1	Arvioija kirjaa arvosanan arviointityökaluun joka sulkee linkin ja estää arvioijaa pääsemästä sinne uudestaan.
+  * Ohjaaja kirjautuu JAMKin arviointityökaluun ja lisää opiskelijan työn sekä arvioijat työkaluun. Tämän jälkeen työkalu lähettää arvioijille henkilökohtaiset arviointilinkit
 
 ### Poikkeukset
  
-   * P1 Arvosanankirjaaminen ei onnistu, joten se ei sulkeudu itsestään. Työkalu antaa virheilmoituksen joka kertoo arvioijalle, ettei hänen arviointi mennyt läpi.
+   * **P1 ** Opinnäytetyön lisääminen arviointiin ei onnistunut. Oppilaan antamat arvioijien yhteystiedot eivät ole oikeassa muodossa.
+
+Lisääminen keskeytyy ja työkalu kehottaa tarkistamaan henkilökentät uudestaan
+
+   * **P2 ** Opinnäytetyön lisääminen epäonnistuu koska oppilas ei ole koulun tietokannassa, koska hänellä ei ole enää opinto-oikeutta, hänet on virheellisesti poistettu tai ohjaaja on kirjoittanut kenttään väärin.
+
+Lisääminen keskeytyy ja työkalu kehottaa tarkistamaan henkilökentät uudestaan ja ehdottaa ottamaan yhteyttä ylläpidolle tarkistaakseen onko opiskelija vielä koulun kirjoilla.
+
+
+
 
 ### Lopputulos	
 
