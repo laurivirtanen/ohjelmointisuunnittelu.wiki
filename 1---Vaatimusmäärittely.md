@@ -66,8 +66,8 @@ Arvioija huomaa sähköpostistaan, että on saanut opinnäytetyön arvioitavaksi
 
 ## Palveluun liittyvät  vaatimukset (Functional Requirements/Non-Functional Requirements).
 
-| **Id **| **Toiminnalliset vaatimukset** | 
-|:-:|:-:|:-:|:-:|
+| **Id**| **Toiminnalliset vaatimukset** | 
+|:-:|:-:|
 | TV01 | Ohjaajien pitää pystyä muokkaamaan arvioijien tietoja jälkikäteen |  
 | TV02 | Arviointisivu pitää lähettää kaikille arvioijille samanaikaisesti |  
 | TV03 | Opiskelijan ja opettajien arviointia ei voi lähettää, jos joku kenttä on jätetty tyhjäksi |  
