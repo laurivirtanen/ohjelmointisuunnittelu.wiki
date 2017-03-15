@@ -36,7 +36,6 @@ Lisääminen keskeytyy ja työkalu kehottaa tarkistamaan henkilökentät uudesta
 
 
 
-
 ### Lopputulos	
 
 Tietokantaan lisätään uusi opinnäytetyö arvioitavaksi
@@ -45,4 +44,7 @@ Tietokantaan lisätään uusi opinnäytetyö arvioitavaksi
 
 Jokaista oppilasta kohden maksimissaan yksi opinnäytetyö. Yhteensä satoja vuodessa/oppilaitos.
 
+### MockUp
+
+[![](http://i.imgur.com/Qn7EyhJ.png)](https://www.fluidui.com/editor/live/preview/p_7nvpwuOAOeEqhcN18CwH1dDVJeyZLA45.1489324915856)
 
