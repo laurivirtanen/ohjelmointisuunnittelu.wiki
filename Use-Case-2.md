@@ -26,11 +26,11 @@ Ohjaaja hyväksyy oppilaan tekemän opinnäytetyön ja viiden arvioijan yhteysti
 
 ### Poikkeukset
  
-   * **P1 ** Opinnäytetyön lisääminen arviointiin ei onnistunut. Oppilaan antamat arvioijien yhteystiedot eivät ole oikeassa muodossa.
+   * **P1** Opinnäytetyön lisääminen arviointiin ei onnistunut. Oppilaan antamat arvioijien yhteystiedot eivät ole oikeassa muodossa.
 
 Lisääminen keskeytyy ja työkalu kehottaa tarkistamaan henkilökentät uudestaan
 
-   * **P2 ** Opinnäytetyön lisääminen epäonnistuu koska oppilas ei ole koulun tietokannassa, koska hänellä ei ole enää opinto-oikeutta, hänet on virheellisesti poistettu tai ohjaaja on kirjoittanut kenttään väärin.
+   * **P2** Opinnäytetyön lisääminen epäonnistuu koska oppilas ei ole koulun tietokannassa, koska hänellä ei ole enää opinto-oikeutta, hänet on virheellisesti poistettu tai ohjaaja on kirjoittanut kenttään väärin.
 
 Lisääminen keskeytyy ja työkalu kehottaa tarkistamaan henkilökentät uudestaan ja ehdottaa ottamaan yhteyttä ylläpidolle tarkistaakseen onko opiskelija vielä koulun kirjoilla.
 
@@ -39,10 +39,10 @@ Lisääminen keskeytyy ja työkalu kehottaa tarkistamaan henkilökentät uudesta
 
 ### Lopputulos	
 
-Tietokantaan lisätään henkilön antama arvosana opinnäytetyölle.
+Tietokantaan lisätään uusi opinnäytetyö arvioitavaksi
 
 ### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
 
-Jokaista opinnäytetyötä kohden arviointi tehdään 5 kertaa, sekä mahdollinen arviointilautakunnan arviointi
+Jokaista oppilasta kohden maksimissaan yksi opinnäytetyö. Yhteensä satoja vuodessa/oppilaitos.
 
 
