@@ -14,10 +14,6 @@ Käyttäjä menee sähköpostistaan arviointityökalun lähettämään linkkiin 
 ### Käyttäjäroolit	
 
   * rooli 1	Vertaisopiskelija 	Lukuoikeudet
-  * rooli 2	Vertaisohjaaja	Lukuoikeudet
-  * rooli 3	Opiskelija 	Lukuoikeudet
-  * rooli 4	Ohjaaja	Kirjoitus- ja lukuoikeudet
-  * rooli 5	Tilaaja	Lukuoikeudet
 
 ### Esitiedot/ehdot	
 
