@@ -70,7 +70,7 @@ Arvioija huomaa sähköpostistaan, että on saanut opinnäytetyön arvioitavaksi
 
 [Use-Case 1](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/Use-Case)
 
-
+Ohjaaja lisää uuden opinnäytetyön arvioitavaksi.
 [Use-Case 2](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/Use-Case-2)
 
 --
