@@ -14,7 +14,7 @@ Testitapaus arviointityökalun sähköpostin lähettämisestä arvioijille
 
 ### Lähde testille
 
-Testitapaus pohjautuu [Ominaisuus 2](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/4.1-Ominaisuus-1)
+Testitapaus pohjautuu työn lisäämisen ominaisuuteen. [Ominaisuus 1](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/4.1-Ominaisuus-1).
 
 ### Alkutilanne (Pre-state): 
 
