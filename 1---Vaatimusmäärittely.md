@@ -10,8 +10,8 @@
 * [Yleiset toiminnalliset vaatimukset](#tuotteen-yleisi%C3%A4-vaatimuksia-ja-rajoituksia-general-requirements-and-restrictions)
 * [Palvelu MockUp]()
 * [Tärkeimmät ominaisuudet](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/1---Vaatimusm%C3%A4%C3%A4rittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
-* [Testaus]()
-* [Lähteet]()
+* [Testaus](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/1---Vaatimusm%C3%A4%C3%A4rittely#testitapaukset)
+* [Lähteet](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/1---Vaatimusm%C3%A4%C3%A4rittely#testitapaukset)
 
 ## Johdatus 
 
