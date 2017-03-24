@@ -75,7 +75,7 @@ Ohjaaja lisää uuden opinnäytetyön arvioitavaksi.
 
 
 
-## Palveluun liittyvät  vaatimukset (Functional Requirements/Non-Functional Requirements).
+## Palveluun liittyvät toiminnalliset  vaatimukset (Functional Requirements).
 
 | **Id**| **Toiminnalliset vaatimukset** | 
 |:-:|:-:|
@@ -89,7 +89,12 @@ Ohjaaja lisää uuden opinnäytetyön arvioitavaksi.
 | TV08 | Täytyy olla nähtävissä monta arviointia on tehty |
 | TV09 | Työnantajan arviointityökalu pitää olla yksinkertaisempi kuin muiden | 
 | TV10 |  Arvosana merkataan opinnäytetöiden tietokantaan, josta opintotoimisto arvostelee lopullisesti | 
-| **Id** |  **Ei toiminnaliset** |
+
+
+## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
+
+| **Id**| **Ei toiminnalliset vaatimukset** | 
+|:-:|:-:|
 | ET01 | Sivu on oltava vähintään suomeksi ja englanniksi | 
 | ET02 |  Toimii sulavasti vanhemmallakin laitteella |
 | ET03 |  Toimii sulavasti hitailla nettiyhteyksillä |
@@ -99,7 +104,6 @@ Ohjaaja lisää uuden opinnäytetyön arvioitavaksi.
 | ET07 |  Piilotettu versionhallinta tiedoista | 
 | ET08 |  Tekee jokaiselle arvioijalle uniikit osoitteet heidän arvostelusivulle |
 | ET09 | Tallentaa keskeneräisen arvostelun 5 sekunnin välein | 
-
 
 ## Palvelu MockUp-prototyyppi
 --
