@@ -1,3 +1,3 @@
-| Testitapaus ID | Testitapauksen nimi|
+| Testitapaus ID | Testitapauksen kuvaus |
 | :-: | :-: |
-| 1. Lisää viiden arvioijan yhteystiedot  | Näyttää OK merkkiä, että olivat oikeassa muodossa | 
+| [TC1] | [Testitapaus arvioinityökalun sähköpostin lähettämisestä](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/5.1-TestCase-1) | 
