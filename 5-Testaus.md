@@ -24,7 +24,7 @@ Ohjaajan on pitänyt vastaanottaa valmis työ ja viiden arvioijan yhteystiedot j
 
 | Askel | Odotettu tulos|
 | :-: | :-: | 
-| 1. Ohjaaja lisää opinnäytetyön yhteystiedot ml. linkin opinnäytetyöhön  | Näyttää OK merkkiä, että olivat oikeassa muodossa | 
+| 1. Ohjaaja lisää opinnäytetyön tekijän yhteystiedot ml. linkin opinnäytetyöhön  | Näyttää OK merkkiä, että olivat oikeassa muodossa | 
 | 2. Lisää arvioijien yhteystiedot  | Näyttää OK merkkiä, että olivat oikeassa muodossa | 
 | 3. Ohjaaja painaa nappia jolla vahvistetaan työn ja arvioijien lisäys | Arviointityökalu kiittää työn lisäämisestä ja lähettää sähköpostin työhön liittyville henkilöille  | 
 |  | | 
