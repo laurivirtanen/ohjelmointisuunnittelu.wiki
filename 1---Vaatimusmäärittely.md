@@ -113,13 +113,10 @@ MockUppi ohjaajan näkökulmasta. Työn lisäämisestä arviointisivulle ja arvi
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
-
-
 | ID | Ominaisuus |
 | :-: | :-: | 
 | [Ominaisuus 1](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/Ominaisuus-1) | Uuden opinnäytetyön lisääminen | 
 | [Ominaisuus 2](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/Ominaisuus-2) | Opinnäytetyön arviointien tilanne | 
-
 
 
 ## Julkaisun suunnitelma
@@ -151,12 +148,11 @@ MockUppi ohjaajan näkökulmasta. Työn lisäämisestä arviointisivulle ja arvi
 
 ### Dokumentit, standardit ja lähteet
 
-
-
 *Lähteet*
 
 | ID | Lähde | Kuvaus | Linkki | 
 |:-:|:-:|:-:|:-:| 
 | Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely | 
+| Id1 | Github | Kurssin Github | https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus |
 
 
