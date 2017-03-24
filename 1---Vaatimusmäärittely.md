@@ -40,13 +40,13 @@ Lauri Virtanen K8455
 Osmo Ohjaaja hyväksyy opiskelijan opinnäytetyön arviointivaiheeseen. Hän kirjautuu arviointityökalu nettisivulle, lisää opiskelijan nimen ja sähköpostin, opinnäytetyön/linkin työhön, sekä opiskelijan antamien henkilöiden sähköposti osoitteet ja nimet. Kun Osmo on lisännyt edellä mainitut henkilötiedot, arviointityökalu lähettää henkilökohtaisen nettiosoitteen sähköpostiin jokaiselle työn tuleville arvioijille(Opiskelija, vertaisopiskelija, Osmo Ohjaaja itse, vertaisohjaaja sekä tilaaja). Tämän jälkeen Osmo avaa sähköpostistaan linkin arviointiin ja hyväksyy arviointinsa jonka jälkeen hän ei voi palata arvioimaan samaa työtä uudestaan.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
---
+
 ![](http://i.imgur.com/5iWPxoB.png)
 
  [Profiilikuvaukset](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/2-Profiilikuvaukset)
 
 
---
+
 
 ## Asiakaspolku (Customer Journey)
 
@@ -71,7 +71,6 @@ Arvioija huomaa sähköpostistaan, että on saanut opinnäytetyön arvioitavaksi
 Ohjaaja lisää uuden opinnäytetyön arvioitavaksi.
 [Use-Case 2](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/Use-Case-2)
 
---
 
 
 
@@ -114,7 +113,7 @@ MockUppi ohjaajan näkökulmasta. Työn lisäämisestä arviointisivulle ja arvi
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
---
+
 
 | ID | Ominaisuus |
 | :-: | :-: | 
@@ -124,7 +123,7 @@ MockUppi ohjaajan näkökulmasta. Työn lisäämisestä arviointisivulle ja arvi
 
 
 ## Julkaisun suunnitelma
---
+
 
 | Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
 |:-:|:-:|:-:|:-:|
@@ -157,7 +156,6 @@ MockUppi ohjaajan näkökulmasta. Työn lisäämisestä arviointisivulle ja arvi
 
 ### Dokumentit, standardit ja lähteet
 
---
 
 
 *Lähteet*
