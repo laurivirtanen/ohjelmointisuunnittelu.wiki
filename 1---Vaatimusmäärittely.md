@@ -137,15 +137,10 @@ MockUppi ohjaajan näkökulmasta. Työn lisäämisestä arviointisivulle ja arvi
 
 ### Testattavuus
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
-
-
+| Testitapaus ID | Testitapauksen kuvaus |
+| :-: | :-: |
+| TC1 | [Testitapaus arvioinityökalun sähköpostin lähettämisestä](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/5.1-TestCase-1) | 
+| TC2 | [Testitapaus uuden työn lisäämisestä](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/5.2-TestCase-2) | 
 
 # Tunnistetut riskit ja testikohteet
 
