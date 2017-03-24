@@ -10,7 +10,7 @@
 * [Yleiset toiminnalliset vaatimukset](#tuotteen-yleisi%C3%A4-vaatimuksia-ja-rajoituksia-general-requirements-and-restrictions)
 * [Palvelu MockUp]()
 * [Tärkeimmät ominaisuudet](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/1---Vaatimusm%C3%A4%C3%A4rittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
-* [Testaus ja laadunvarmistus]()
+* [Testaus]()
 * [Lähteet]()
 
 ## Johdatus 
@@ -119,30 +119,12 @@ MockUppi ohjaajan näkökulmasta. Työn lisäämisestä arviointisivulle ja arvi
 | [Ominaisuus 2](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/Ominaisuus-2) | Opinnäytetyön arviointien tilanne | 
 
 
-## Julkaisun suunnitelma
-
-
-| Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
-|:-:|:-:|:-:|:-:|
-| 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-
-
-# Testauksen vaatimukset (Testing requirements)
-
-### Testattavuus
+## Testitapaukset
 
 | Testitapaus ID | Testitapauksen kuvaus |
 | :-: | :-: |
 | TC1 | [Testitapaus arvioinityökalun sähköpostin lähettämisestä](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/5.1-TestCase-1) | 
 | TC2 | [Testitapaus uuden työn lisäämisestä](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/5.2-TestCase-2) | 
-
-# Tunnistetut riskit ja testikohteet
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
 
 
 
