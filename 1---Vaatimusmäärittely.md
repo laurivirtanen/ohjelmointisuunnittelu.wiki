@@ -106,7 +106,7 @@ Ohjaaja lisää uuden opinnäytetyön arvioitavaksi.
 | ET09 | Tallentaa keskeneräisen arvostelun 5 sekunnin välein | 
 
 ## Palvelu MockUp-prototyyppi
---
+
 MockUppi ohjaajan näkökulmasta. Työn lisäämisestä arviointisivulle ja arviointien etenemisestä.
 
 [![](http://i.imgur.com/Qn7EyhJ.png)](https://www.fluidui.com/editor/live/preview/p_7nvpwuOAOeEqhcN18CwH1dDVJeyZLA45.1489324915856)
