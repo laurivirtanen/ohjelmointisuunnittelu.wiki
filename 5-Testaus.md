@@ -10,7 +10,7 @@
 
 ### Testitapauksen kuvaus
 
-Testitapaus uuden opinnäytetyön lisäämisen arviointiin
+Testitapaus arviointityökalun sähköpostin lähettämisestä arvioijille
 
 ### Lähde testille
 
@@ -24,22 +24,21 @@ Ohjaajan on pitänyt vastaanottaa valmis työ ja viiden arvioijan yhteystiedot j
 
 | Askel | Odotettu tulos|
 | :-: | :-: | 
-| 1. Ohjaaja lisää opinnäytetyön tekijän yhteystiedot ml. linkin opinnäytetyöhön  | Näyttää OK merkkiä, että olivat oikeassa muodossa | 
-| 2. Lisää arvioijien yhteystiedot  | Näyttää OK merkkiä, että olivat oikeassa muodossa | 
-| 3. Ohjaaja painaa nappia jolla vahvistetaan työn ja arvioijien lisäys | Arviointityökalu kiittää työn lisäämisestä ja lähettää sähköpostin arviointiin kaikille henkilöille  | 
+| 1. Lisää viiden arvioijan yhteystiedot  | Näyttää OK merkkiä, että olivat oikeassa muodossa | 
+| 2. Ohjaaja painaa nappia jolla vahvistetaan työn ja arvioijien lisäys | Arviointityökalu kiittää työn lisäämisestä ja lähettää sähköpostin arviointiin kaikille henkilöille  | 
 
 
 ### Huomioitava testin aikana
 
-* Pitää verrata löytyykö opiskelija jonka työ lisätään koulun tietokannasta, eikä hänellä ole toista opinnäytetyötä arvioinnissa.
 * Pitää tarkistaa lähettääkö arviointityökalu henkilökohtaisen linkin kaikkien sähköpostiin
 * Testin pitää ilmoittaa jos yhteystiedot esim. Sähköposti on väärässä muodossa
+* Lähtivätkö sähköpostit samanaikaisesti
 
 ### Testin lopputilanne (End-State)
 
-Lopputilanteessa arviointityökaluun on tullut uusi arviointia kaipaava työ ja lisätyille henkilöille on lähtenyt henkilökohtaiset arviointilinkit sähköpostiin.
+Viidelle arvioijalle on lähtenyt sähköposti joka sisältää henkilökohtaisen arviointilinkin
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-* PASS: Työ löytyy arviointityökalusta ja arvioijilla on linkit sähköpostissa
-* FAIL: Sähköpostit eivät ole lähteneet tai henkilölle joka ei löydy koulun tietokannasta on lisätty työ arvioitavaksi.
+* PASS: Työkalu on lähettänyt onnistuneesti viisi sähköpostia ohjaajan lisäämiin sähköposteihin ja kyseisissä sähköposteissa on henkilökohtaiset arviointilinkit
+* FAIL: Sähköpostit eivät ole lähteneet/Sähköpostit ovat identtiset/Sähköpostissa oleva arviointilinkki ei ole toiminnassa
