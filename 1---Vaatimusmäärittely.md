@@ -43,6 +43,8 @@ Osmo Ohjaaja hyväksyy opiskelijan opinnäytetyön arviointivaiheeseen. Hän kir
 
 ![](http://i.imgur.com/5iWPxoB.png)
 
+
+## Profiilikuvaukset
  [Profiilikuvaukset](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/2-Profiilikuvaukset)
 
 
