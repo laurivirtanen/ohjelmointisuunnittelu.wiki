@@ -57,7 +57,7 @@ Mahdollinen asiakas
 
 --
 
-## Mr Anderson
+## Mr. Anderson
 
 <img src="https://www.wired.com/images_blogs/rawfile/2013/04/Platon_BillClinton-660x918.jpg" width="256">
 
