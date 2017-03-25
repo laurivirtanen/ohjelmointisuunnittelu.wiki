@@ -47,8 +47,7 @@ Kun Osmo on lisännyt edellä mainitut henkilötiedot, arviointityökalu lähett
 
 
 ## Profiilikuvaukset
- [Profiilikuvaukset](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/2-Profiilikuvaukset)
-
+ 
 | Rooli | Nimi |
 | :-:|:-:|
 | Ohjaaja | [Herra Isoherra](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/2-Profiilikuvaukset#herra-isoherra) |
