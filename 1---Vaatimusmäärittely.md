@@ -53,11 +53,10 @@ Kun Osmo on lisännyt edellä mainitut henkilötiedot, arviointityökalu lähett
 | :-:|:-:|
 | Ohjaaja | [Herra Isoherra](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/2-Profiilikuvaukset#herra-isoherra) |
 Vertaisohjaaja | [Nasse Nalkuttaja](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/2-Profiilikuvaukset#nasse-nalkuttaja)|
-|||
-|||
-|||
-|||
-|||
+|Opiskelija |[Oliver Opiskelija](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/2-Profiilikuvaukset#oliver-opiskelija)|
+|Opiskelija| [Pasi Antero](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/2-Profiilikuvaukset#pasi-antero)|
+|Tilaaja|[Mr. Anderson](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/2-Profiilikuvaukset#mr-anderson)|
+|Ulkopuolinen uhka|[Hacker Dude](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/2-Profiilikuvaukset#hacker-dude)|
 
 
 
