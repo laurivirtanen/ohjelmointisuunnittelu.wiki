@@ -80,10 +80,10 @@ Kun kaikki 5 arvostelua on annettu arviointityökalu lähettää kyseisen työn 
 
 ### Use Case 1 & 2 
 
-| Use Case ID | Kuvaus |
+| UC ID | Kuvaus |
 |:-:|:-:|
-|[Use-Case 1](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/3.1-Use-Case)|Arvioija huomaa sähköpostistaan, että on saanut opinnäytetyön arvioitavaksi. Hän menee sähköpostista tulleeseen linkkiin JAMKin arviointityökaluun ja arvioi joko ennalta luetun opinnäytetyön tai lukee opinnäytetyön arviointityökalun sisällä olleesta linkistä jonka jälkeen hän arvioi opinnäytetyön. |
-|[Use-Case 2](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/3.2-Use-Case-2)|Ohjaaja lisää uuden opinnäytetyön arvioitavaksi.|
+|[UC1](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/3.1-Use-Case)|Arvioija huomaa sähköpostistaan, että on saanut opinnäytetyön arvioitavaksi. Hän menee sähköpostista tulleeseen linkkiin JAMKin arviointityökaluun ja arvioi joko ennalta luetun opinnäytetyön tai lukee opinnäytetyön arviointityökalun sisällä olleesta linkistä jonka jälkeen hän arvioi opinnäytetyön. |
+|[UC2](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/3.2-Use-Case-2)|Ohjaaja lisää uuden opinnäytetyön arvioitavaksi.|
 
 
 
