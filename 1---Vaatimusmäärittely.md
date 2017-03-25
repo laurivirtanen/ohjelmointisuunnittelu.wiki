@@ -109,6 +109,7 @@ Ohjaaja lisää uuden opinnäytetyön arvioitavaksi.
 ## Palvelu MockUp-prototyyppi
 
 MockUppi ohjaajan näkökulmasta. Työn lisäämisestä arviointisivulle ja arviointien etenemisestä.
+![](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/6-MockUp)
 
 
 
