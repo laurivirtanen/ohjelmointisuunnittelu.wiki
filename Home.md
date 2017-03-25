@@ -1,6 +1,5 @@
 TTOS0100 Kurssin harjoitustyö HT0
 
-Tämä on harjoitustyön etusivu
 * [Linkki vaatimusmäärittelyyn](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/1---Vaatimusm%C3%A4%C3%A4rittely)
 
 
