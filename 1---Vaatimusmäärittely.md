@@ -37,9 +37,9 @@ Lauri Virtanen K8455
 
 ## Asiakastarina
 
-Osmo Ohjaaja hyväksyy opiskelijan opinnäytetyön arviointivaiheeseen. Hän kirjautuu arviointityökalu nettisivulle, lisää opiskelijan nimen ja sähköpostin, opinnäytetyön/linkin työhön, sekä opiskelijan antamien henkilöiden sähköposti osoitteet ja nimet.
+Nasse Nalkuttaja hyväksyy opiskelijan opinnäytetyön arviointivaiheeseen. Hän kirjautuu arviointityökalu nettisivulle, lisää opiskelijan nimen ja sähköpostin, opinnäytetyön/linkin työhön, sekä opiskelijan antamien henkilöiden sähköposti osoitteet ja nimet.
 
-Kun Osmo on lisännyt edellä mainitut henkilötiedot, arviointityökalu lähettää henkilökohtaisen nettiosoitteen sähköpostiin jokaiselle työn tuleville arvioijille(Opiskelija, vertaisopiskelija, Osmo Ohjaaja itse, vertaisohjaaja sekä tilaaja). Tämän jälkeen Osmo avaa sähköpostistaan linkin arviointiin ja hyväksyy arviointinsa jonka jälkeen hän ei voi palata arvioimaan samaa työtä uudestaan.
+Kun Nasse on lisännyt edellä mainitut henkilötiedot, arviointityökalu lähettää henkilökohtaisen nettiosoitteen sähköpostiin jokaiselle työn tuleville arvioijille(Opiskelija, vertaisopiskelija, Nasse Nalkuttaja itse, vertaisohjaaja sekä tilaaja). Tämän jälkeen Nasse avaa sähköpostistaan linkin arviointiin ja hyväksyy arviointinsa jonka jälkeen hän ei voi palata arvioimaan samaa työtä uudestaan.
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
