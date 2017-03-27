@@ -139,6 +139,9 @@ MockUppi ohjaajan näkökulmasta. Työn lisäämisestä arviointisivulle ja arvi
 | :-: | :-: |
 | TC1 | [Testitapaus arvioinityökalun sähköpostin lähettämisestä](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/5.1-TestCase-1) | 
 | TC2 | [Testitapaus uuden työn lisäämisestä](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/5.2-TestCase-2) | 
+|TC3|[Testitapaus 3](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/5.3-Test-Case-3)|
+|TC4|[Testitapaus 4](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/5.4-Test-Case-4)|
+|TC5|[Testitapaus 5](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/5.5-Test-Case-5)|
 
 
 
