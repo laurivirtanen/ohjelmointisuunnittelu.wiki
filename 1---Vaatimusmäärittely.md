@@ -131,7 +131,7 @@ MockUppi ohjaajan näkökulmasta. Työn lisäämisestä arviointisivulle ja arvi
 | :-: | :-: | 
 | [Ominaisuus 1](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/Ominaisuus-1) | Uuden opinnäytetyön lisääminen | 
 | [Ominaisuus 2](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/Ominaisuus-2) | Opinnäytetyön arviointien tilanne | 
-
+|[Ominaisuus 3](https://github.com/laurivirtanen/ohjelmointisuunnittelu/wiki/4.3-Ominaisuus-3)| Arvioinnin tekeminen|
 
 ## Testitapaukset
 
